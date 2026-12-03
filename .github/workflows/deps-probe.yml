@@ -23,4 +23,4 @@ jobs:
           gradle :app:dependencyInsight --dependency androidx.fragment --configuration releaseRuntimeClasspath -q 2>&1 | head -60
           gradle :app:dependencies --configuration releaseRuntimeClasspath -q 2>&1 | grep -E 'androidx.activity|compose.material3:|androidx.core:core:|fragment' | sort -u | head -20
           echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
