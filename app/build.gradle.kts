@@ -73,6 +73,8 @@ dependencies {
   implementation(libs.androidx.activity.compose)
   // Google Play in-app rating sheet
   implementation("com.google.android.play:review-ktx:2.0.2")
+  // review-ktx pulls in androidx.fragment 1.1.0 (via play-services-basement); Play flags it as outdated
+  implementation("androidx.fragment:fragment:1.8.9")
   // implementation(libs.androidx.camera.camera2)
   // implementation(libs.androidx.camera.core)
   // implementation(libs.androidx.camera.lifecycle)
