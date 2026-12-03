@@ -1,0 +1,150 @@
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/8a5adaa8001514403ada5d47fe36a810/transformed/transition-1.6.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/d1577e7168a0d2ede71fe9b6732888e3/transformed/dynamicanimation-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/0d5914e69131d39ea8832e727a5b8d94/transformed/legacy-support-core-utils-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/bb925a58acc22ac21ae9f7ef03bda8fb/transformed/emoji2-1.4.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/16705fd929b77e64486f3812ad0b9715/transformed/lifecycle-runtime-ktx because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/a1bf977ef375bad48d6501f2a7ceb2bf/transformed/lifecycle-process-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/b7be6c21fb5e4ec98293b248498aa16c/transformed/lifecycle-livedata-core-ktx-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/a6a5f6f74c920e2c3e3ca41bfc633e66/transformed/lifecycle-viewmodel-ktx-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/503949700bb50228f7afe60dbd0f90dc/transformed/lifecycle-livedata-core-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/8d9b07add1f0541a5cca195ee7e912ab/transformed/lifecycle-livedata-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/0f4c2f9527b35d9adcddb5a762cf73b9/transformed/lifecycle-viewmodel-2.9.4 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/dd4dfec9b4291d85a21221e78d3948b3/transformed/lifecycle-viewmodel-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/e035664aa43922e7deacc7695683bfd0/transformed/lifecycle-runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/90349573b3649deed385f6b0e8a466af/transformed/lifecycle-viewmodel-savedstate-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/a90227e81c84d5168508b05e0a4337b1/transformed/runtime-annotation because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/252f9dd55327ad1c378f5845786b417a/transformed/runtime-retain because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/6019fce691b5185a50db116c441e427b/transformed/runtime because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/1611a4399b0e2855908d6c71deb4d7d0/transformed/runtime-saveable because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/beca1f423ff023caf095234908da3730/transformed/savedstate-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/4df6cfc92cebfe6460c79e1650eb65ea/transformed/savedstate-ktx-1.3.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/5845078005f010765b237ad6975fca34/transformed/savedstate-compose because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/e6e347a431566667901d579c9d078c76/transformed/window-1.5.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/f707de9ef7c35028c7d5e422c59a4b6e/transformed/window-core because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/0a24a0a9e257bd241e585c143ee3b451/transformed/lifecycle-runtime-compose-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/9f699768628d941f83fe8fa81e8a3573/transformed/lifecycle-viewmodel-compose-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/3e3e5da2fbdf9cec6d4d698987bbfad8/transformed/ui because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/50903ba08cb12b5e89588788330a61ea/transformed/ui-test-manifest-1.10.5 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/bdec36f5dc67a1e0b196401867ddecbf/transformed/print-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/7f3cd518f464826e150e59620a8bf1c7/transformed/documentfile-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/9.3.1/transforms/e936ffa2d871366c4842a7a582fcb1fb/transformed/localbroadcastmanager-1.0.0 because:
+  Caching not enabled.
+Build cache key for task ':app:testDebugUnitTest' is ac1baa18dfdd56c7202a57da0d75f8e9
+Task ':app:testDebugUnitTest' is not up-to-date because:
+  No history is available.
+file or directory '/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/generated/ksp/debugUnitTest/resources', not found
+file or directory '/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/generated/ksp/debugUnitTest/classes', not found
+file or directory '/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/intermediates/javac/debugUnitTest/compileDebugUnitTestJavaWithJavac/classes', not found
+Starting process 'Gradle Test Executor 1'. Working directory: /home/runner/work/Mixtape-Pro/Mixtape-Pro/app Command: /usr/lib/jvm/temurin-21-jdk-amd64/bin/java -Djava.awt.headless=true -Djava.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib:/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/src/testDebug/jniLibs:/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/src/test/jniLibs -Dorg.gradle.internal.worker.tmpdir=/home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/tmp/testDebugUnitTest/work --add-opens=java.base/java.io=ALL-UNNAMED @/home/runner/.gradle/.tmp/gradle-worker-classpath4872900639349722099txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+Gradle Test Executor 1 started executing tests.
+
+> Task :app:testDebugUnitTest
+
+LiveApiCheckTest > liveApis STANDARD_OUT
+    ART    [Nickelback - Burn It to the Ground] -> file:///tmp/robolectric-LiveApiCheckTest_liveApis493461005213455889/com.mixtapepro.player-dataDir/files/artwork/art_test_-1891660041.jpg
+    LYRICS [Nickelback - Burn It to the Ground] -> 60 lines
+    ART    [Nickelback - When We Stand Together] -> file:///tmp/robolectric-LiveApiCheckTest_liveApis493461005213455889/com.mixtapepro.player-dataDir/files/artwork/art_test_-1326496848.jpg
+    LYRICS [Nickelback - When We Stand Together] -> 60 lines
+    ART    [Chris Isaak - Wicked Game] -> file:///tmp/robolectric-LiveApiCheckTest_liveApis493461005213455889/com.mixtapepro.player-dataDir/files/artwork/art_test_415990489.jpg
+    LYRICS [Chris Isaak - Wicked Game] -> 38 lines
+    ART    [The Righteous Brothers - You've Lost That Lovin' Feelin'] -> file:///tmp/robolectric-LiveApiCheckTest_liveApis493461005213455889/com.mixtapepro.player-dataDir/files/artwork/art_test_58216561.jpg
+    LYRICS [The Righteous Brothers - You've Lost That Lovin' Feelin'] -> 41 lines
+    ART    [Unknown Artist - Kenny Loggins - Playing With the Boys] -> file:///tmp/robolectric-LiveApiCheckTest_liveApis493461005213455889/com.mixtapepro.player-dataDir/files/artwork/art_test_960008533.jpg
+    LYRICS [Unknown Artist - Kenny Loggins - Playing With the Boys] -> 51 lines
+    ART    [RAJIV DIXIT - Viruddh Bhojan kabhi na] -> NONE
+    LYRICS [RAJIV DIXIT - Viruddh Bhojan kabhi na] -> NONE
+    AUDIUS trending -> 100 tracks; first=Skrillex - Kliptown Empyrean | https://api.audius.co/v1/tracks/G0wyE/stream?app_name=MixtapePro
+    AUDIUS search synthwave -> 10 tracks
+    ARCHIVE preset -> 40 items; first=csr049
+    ARCHIVE tracks for csr049 -> 16; first=https://archive.org/download/csr049/csr049_wcwc_01-nick-chapman_take-me-now.mp3
+    REDIRECT https://streams.90s90s.de/eurodance/mp3-192/ -> https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?sABC=6o11o4sr%230%239125088047r8n73q1q0678164p559n39%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796322558
+    RADIO  OK   200 audio/mpeg 62KB 111ms  https://streams.90s90s.de/eurodance/mp3-192/
+    RADIO  OK   200 audio/mpeg 64KB 126ms  https://listen.181fm.com/181-star90s_128k.mp3
+    REDIRECT https://stream-relay-geo.ntslive.net/stream -> https://audio-edge-vqwx4.yyz.g.radiomast.io/nts1
+    RADIO  OK   200 audio/mpeg 64KB 111ms  https://stream-relay-geo.ntslive.net/stream
+    RADIO  OK   200 audio/mpeg 63KB 53ms  https://ice5.somafm.com/indiepop-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/groovesalad-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/secretagent-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 52ms  https://ice5.somafm.com/dronezone-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/u80s-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/beatblender-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 52ms  https://ice5.somafm.com/defcon-128-mp3
+    RADIO  OK   200 audio/mpeg 64KB 429ms  https://relay.rainwave.cc/chiptune.mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/suburbsofgoa-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 55ms  https://ice5.somafm.com/poptron-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/lush-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/spacestation-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/cliqhop-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/covers-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 51ms  https://ice5.somafm.com/bootliquor-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/illstreet-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/fluid-128-mp3
+    RADIO  OK   200 audio/mpeg 63KB 50ms  https://ice5.somafm.com/missioncontrol-128-mp3
+    RADIO  OK   200 audio/mpeg 64KB 122ms  https://listen.181fm.com/181-power_128k.mp3
+    RADIO  OK   200 audio/mpeg 64KB 112ms  https://listen.181fm.com/181-uktop40_128k.mp3
+    RADIO  OK   200 audio/mpeg 64KB 129ms  https://live.powerhitz.com/hitlist
+    RADIO  OK   200 audio/mpeg 64KB 123ms  https://live.powerhitz.com/hot108
+    REDIRECT https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3 -> https://d121.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3MyV0BkQAmJft49qWWiaJ6zQQ61&token=bH0FXKkWqRuIq8EjoO3-tFWlZ9gvX4mIlj1C-mHQ4eQ&tvf=mFiF8IDl7RhkMTIxLnJuZGZuay5jb20
+    RADIO  OK   200 audio/mpeg 64KB 280ms  https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+    RADIO  OK   200 audio/mpeg 63KB 274ms  https://icecast.omroep.nl/3fm-bb-mp3
+    RADIO  OK   200 audio/mpeg 63KB 318ms  https://orf-live.ors-shoutcast.at/fm4-q2a
+    RADIO  OK   200 audio/mpeg 64KB 509ms  https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+    RADIO  OK   200 audio/mpeg 63KB 113ms  https://stream.radioparadise.com/mp3-192
+
+Gradle Test Executor 1 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Generating HTML test report...
+Finished generating test html results (0.031 secs) into: /home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/reports/tests/testDebugUnitTest
+Finished generating test XML results (0.004 secs) into: /home/runner/work/Mixtape-Pro/Mixtape-Pro/app/build/test-results/testDebugUnitTest
+Stored cache entry for task ':app:testDebugUnitTest' with cache key ac1baa18dfdd56c7202a57da0d75f8e9
+Resolve mutations for :app:finalizeTestRoborazziDebug (Thread[#109,Execution worker Thread 3,5,main]) started.
+:app:finalizeTestRoborazziDebug (Thread[#109,Execution worker Thread 3,5,main]) started.
+
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+Roborazzi: roborazziTestFinalizer.onlyIf doesRoborazziRun false
+Skipping task ':app:finalizeTestRoborazziDebug' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Build d60cc1c4-5b5a-4693-be90-9f0c0421f594 is started
+AAPT2 aapt2-9.1.1-14792394-linux Daemon #0: shutdown
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796322457282.json
+Build d60cc1c4-5b5a-4693-be90-9f0c0421f594 is closed
+
+See the complete report at file:///home/runner/work/Mixtape-Pro/Mixtape-Pro/build/reports/configuration-cache/am8ij1v7io5j90e2ooa091kmx/4ybdhkmcny7jtrbsemcorrbmk/configuration-cache-report.html
+
+BUILD SUCCESSFUL in 2m 1s
+32 actionable tasks: 32 executed
+Configuration cache entry stored.
+dependencies-accessors (/home/runner/.gradle/caches/9.3.1/dependencies-accessors) removing files not accessed on or after Thu Nov 26 18:29:34 UTC 2026.
+dependencies-accessors (/home/runner/.gradle/caches/9.3.1/dependencies-accessors) cleanup deleted 0 files/directories.
+dependencies-accessors (/home/runner/.gradle/caches/9.3.1/dependencies-accessors) cleaned up in 0.0 secs.
